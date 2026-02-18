@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+torch
+torchvision
+opencv-python-headless
+pydicom
+numpy
+reportlab
+pillow
+httpx
+aiofiles
+pydantic
+ultralytics
+matplotlib

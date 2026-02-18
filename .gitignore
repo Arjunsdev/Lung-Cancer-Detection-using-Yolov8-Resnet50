@@ -1,0 +1,21 @@
+# System
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Database
+*.db
+backend/radiology.db
+
+# Generated Files
+backend/outputs/
+
+# Large Models
+backend/models/*.pt
+
+# Node
+node_modules/
